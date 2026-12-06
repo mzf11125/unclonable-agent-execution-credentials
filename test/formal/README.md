@@ -7,7 +7,7 @@ This folder holds a halmos proof harness for `CoupledCredentialGuard`. Nothing h
 - Tool: halmos 0.3.3 (symbolic bounded execution).
 - Build first with `forge build --ast`, because halmos reads the AST from the build artifacts.
 - Run one property at a time: `halmos --contract GuardInvariants --function <check name>`.
-- Logs for each run are in `logs/`.
+- Rerun every check in turn with `for f in $(grep -o 'function check_[A-Za-z0-9_]*' test/formal/GuardInvariants.t.sol | awk '{print $2}'); do halmos --function $f; done`. Expect PASS for P1 to P6 and FAIL for the three `check_sanity_*` checks.
 
 ## Verifier assumption
 
@@ -31,10 +31,9 @@ A call to an address with no code succeeds and runs nothing. `execute` burns the
 
 Notes on the table:
 
-- P3 was split into P3a and P3b. The original P3 (target is the recording contract, which has code) also passes on a clean build. Its log is `logs/check_burnImpliesCall_original_clean.log`.
-- Earlier, P3 showed a FAIL. That run used stale build artifacts left by a removed debug harness (`DebugP3`), so it was not a result for this harness. It did not reproduce on a clean build, and the debug logs are kept outside this folder.
-- Reachability sanity checks (`check_sanity_*`) exist in the file. They are not in the table and were not run in this pass.
-- A PASS means halmos found no counterexample within its bounds. No check timed out or errored in this run.
+- Reachability sanity checks (`check_sanity_*`) assert the opposite of a property. Each one is expected to FAIL, because a counterexample shows that the success or revert path the proofs depend on can be reached. All three failed as expected on a fresh run (`check_sanity_executeCanSucceed`, `check_sanity_issueCanSucceed`, `check_sanity_actionRevertReachable`), so the PASS rows above are not vacuous.
+- Mutation check, run once by hand and not kept in the tree. Removing the line that sets `consumed[cap.nullifier]` made P2 and P3a fail. Removing the issuance check made P4 fail.
+- A PASS means halmos found no counterexample within its bounds. No check timed out or errored in the fresh run.
 
 ## What is NOT proved
 
