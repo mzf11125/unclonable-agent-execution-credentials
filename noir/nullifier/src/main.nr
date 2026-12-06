@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: CC0-1.0
 
 mod hash;
+mod diff_vectors;
 
 /// Nullifier and capability commitment relation for ERC-8380.
 ///
