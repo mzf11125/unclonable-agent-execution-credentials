@@ -96,7 +96,7 @@ contract CoupledCredentialGuard is IUnclonableCredential {
             // A nullifier is public after its first spend. Authenticate this opening before
             // using caller-supplied capability metadata as collision evidence.
             bytes32[] memory collisionInputs = _buildPublicInputs(cap);
-            if (!_verify(proof, collisionInputs)) revert BadProof();
+            if (!verifier.verify(proof, collisionInputs)) revert BadProof();
 
             bytes32 firstCommitment = consumedCommitment[cap.nullifier];
             if (!issued[cap.capabilityCommitment]) {
@@ -120,7 +120,7 @@ contract CoupledCredentialGuard is IUnclonableCredential {
         if (action != cap.actionCommitment) revert ActionMismatch(cap.actionCommitment, action);
 
         bytes32[] memory publicInputs = _buildPublicInputs(cap);
-        if (!_verify(proof, publicInputs)) revert BadProof();
+        if (!verifier.verify(proof, publicInputs)) revert BadProof();
 
         // Burn and act atomically: a consumed nullifier always means the action ran.
         consumed[cap.nullifier] = true;
@@ -130,16 +130,6 @@ contract CoupledCredentialGuard is IUnclonableCredential {
         (bool ok,) = target.call(callData);
         if (!ok) revert ActionReverted();
         return cap.nullifier;
-    }
-
-    /// @dev A verifier that reverts on a malformed or tampered proof is the same outcome as one
-    ///      that returns false: the proof is rejected with BadProof, never accepted.
-    function _verify(bytes calldata proof, bytes32[] memory publicInputs) internal view returns (bool) {
-        try verifier.verify(proof, publicInputs) returns (bool ok) {
-            return ok;
-        } catch {
-            return false;
-        }
     }
 
     /// @inheritdoc IUnclonableCredential
