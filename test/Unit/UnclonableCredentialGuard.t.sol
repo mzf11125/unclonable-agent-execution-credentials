@@ -5,6 +5,7 @@ import {Fixtures} from "../helpers/Fixtures.sol";
 import {IUnclonableCredential} from "src/interfaces/IUnclonableCredential.sol";
 import {UnclonableCredentialGuard} from "src/UnclonableCredentialGuard.sol";
 import {HonkVerifierAdapter} from "src/verifier/HonkVerifierAdapter.sol";
+import {HonkVerifier} from "src/verifier/HonkVerifier.sol";
 import {CapabilityCommitment} from "src/libraries/CapabilityCommitment.sol";
 
 contract UnclonableCredentialGuardTest is Fixtures {
@@ -90,9 +91,9 @@ contract UnclonableCredentialGuardTest is Fixtures {
         guard.consume(cap, _proof("unit_idx1"));
     }
 
-    /// @dev Real proof through the HonkVerifierAdapter, the composition the deployment uses.
+    /// @dev Real proof through a Guard whose verifier is a freshly deployed adapter over HonkVerifier.
     function test_Composition_RealProofThroughAdapter() public {
-        HonkVerifierAdapter adapter = new HonkVerifierAdapter(address(verifier));
+        HonkVerifierAdapter adapter = new HonkVerifierAdapter(address(new HonkVerifier()));
         UnclonableCredentialGuard composed = new UnclonableCredentialGuard(address(adapter), address(domainRegistry));
         IUnclonableCredential.Capability memory cap = _unitCap();
         vm.prank(EXECUTOR);

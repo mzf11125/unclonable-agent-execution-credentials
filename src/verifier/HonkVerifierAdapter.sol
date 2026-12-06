@@ -39,15 +39,24 @@ contract HonkVerifierAdapter is IVerifier {
         IUnclonableCredential.Capability calldata cap
     ) external view returns (bool) {
         bytes32[] memory publicInputs = _buildPublicInputs(cap);
-        return verifier.verify(proof, publicInputs);
+        return _verifyRaw(proof, publicInputs);
     }
 
     /// @notice Verify a proof against raw public inputs.
-    /// @dev Provided for compatibility with IVerifier.
+    /// @dev The generated HonkVerifier reverts on an invalid proof, while IVerifier reports
+    ///      validity as a bool. Map a revert to false so callers see a rejection, not a revert.
     function verify(
         bytes calldata proof,
         bytes32[] calldata publicInputs
     ) external view returns (bool) {
-        return verifier.verify(proof, publicInputs);
+        return _verifyRaw(proof, publicInputs);
+    }
+
+    function _verifyRaw(bytes calldata proof, bytes32[] memory publicInputs) internal view returns (bool) {
+        try verifier.verify(proof, publicInputs) returns (bool ok) {
+            return ok;
+        } catch {
+            return false;
+        }
     }
 }

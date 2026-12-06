@@ -6,6 +6,7 @@ import {IUnclonableCredential} from "src/interfaces/IUnclonableCredential.sol";
 import {DomainRegistry} from "src/libraries/DomainRegistry.sol";
 import {CapabilityCommitment} from "src/libraries/CapabilityCommitment.sol";
 import {HonkVerifier} from "src/verifier/HonkVerifier.sol";
+import {HonkVerifierAdapter} from "src/verifier/HonkVerifierAdapter.sol";
 
 /// @notice Shared fixtures for ERC-8380 tests.
 /// @dev Every capability here is built with the CapabilityCommitment library, the single source of
@@ -37,7 +38,8 @@ contract Fixtures is Test {
     bytes32 internal constant ACTION_42 = bytes32(uint256(0x42));
 
     DomainRegistry internal domainRegistry;
-    HonkVerifier internal verifier;
+    /// @dev The Guard's verifier: the generated HonkVerifier behind the bool-returning adapter.
+    HonkVerifierAdapter internal verifier;
 
     /// @dev Deploys the registry (domain HOME_DOMAIN_ID owned by orchestrator) and the real verifier,
     ///      and pins the chain and time the proofs were generated for.
@@ -46,7 +48,7 @@ contract Fixtures is Test {
         vm.warp(NOW_TS);
         domainRegistry = new DomainRegistry();
         domainRegistry.registerDomain(HOME_DOMAIN_ID, orchestrator);
-        verifier = new HonkVerifier();
+        verifier = new HonkVerifierAdapter(address(new HonkVerifier()));
     }
 
     /// @dev Builds a capability from the library. Used for every scenario and for negative variants.
