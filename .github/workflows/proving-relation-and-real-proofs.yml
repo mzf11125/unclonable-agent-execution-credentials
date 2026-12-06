@@ -1,0 +1,66 @@
+# Proves the circuit relation and real proof acceptance:
+#   1. nargo test on the nullifier circuit (keccak relation, known vectors, should_fail cases).
+#   2. script/gen_proofs.sh regenerates every scenario, each verified offchain with bb verify, and
+#      the committed fixtures must match byte for byte.
+#   3. forge tests that accept or reject real UltraHonk proofs (e2e and adversarial suites).
+# It does not audit the circuit, the verifier, or the Guard.
+name: proving-relation-and-real-proofs
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  NARGO_VERSION: 1.0.0-beta.21
+  BB_VERSION: 5.0.0-nightly.20260324
+
+jobs:
+  prove:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository with submodules
+        uses: actions/checkout@v7.0.1
+        with:
+          submodules: recursive
+
+      - name: Install Foundry toolchain
+        uses: foundry-rs/foundry-toolchain@v1.9.2
+        with:
+          version: stable
+
+      - name: Install noirup and nargo ${{ env.NARGO_VERSION }}
+        run: |
+          curl -L https://raw.githubusercontent.com/noir-lang/noirup/main/install | bash
+          echo "$HOME/.nargo/bin" >> "$GITHUB_PATH"
+          "$HOME/.nargo/bin/noirup" -v "$NARGO_VERSION"
+
+      - name: Install bbup and bb ${{ env.BB_VERSION }}
+        run: |
+          curl -L https://raw.githubusercontent.com/AztecProtocol/aztec-packages/next/barretenberg/bbup/install | bash
+          echo "$HOME/.bb" >> "$GITHUB_PATH"
+          "$HOME/.bb/bbup" -v "$BB_VERSION"
+
+      - name: Check tool versions
+        run: |
+          nargo --version
+          bb --version
+          forge --version
+
+      - name: Noir circuit tests
+        working-directory: noir/nullifier
+        run: nargo test
+
+      - name: Regenerate proof fixtures and verify each offchain
+        run: bash script/gen_proofs.sh
+
+      - name: Committed fixtures must match regenerated fixtures
+        run: git diff --exit-code -- test/fixtures
+
+      - name: Forge end-to-end real-proof tests
+        run: forge test --match-path "test/e2e/*"
+
+      - name: Forge adversarial tests
+        run: forge test --match-path "test/adversarial/*"
