@@ -122,8 +122,36 @@ def write_nr(vs):
                 f"{hx(nullifier(s))}, {hx(commitment(s, f))});"
             )
         lines += ["}", ""]
+    lines += range_tests()
     OUT.write_text("\n".join(lines))
     print(f"wrote {len(vs)} vectors to {OUT}")
+
+
+FIELD_NAMES = ["agent_id", "home_chain_id", "home_domain_id", "capability_index",
+               "action_commitment", "executor", "expiry"]
+
+
+def main_call(salt, f):
+    n, c = nullifier(salt), commitment(salt, f)
+    return (f"    crate::main({bytes_lit(salt)}, {hx(c)}, {', '.join(hx(x) for x in f)}, {hx(n)});")
+
+
+def range_tests():
+    """Witnesses that are fully consistent (hashes computed from the oversized value) except that one
+    public input is out of range, so only the assert_max_bit_size checks can reject them."""
+    salt = bytes(range(32))
+    base = [1, 10, 2, 3, 0x1234ABCD, 0xABCDEF0123456789ABCDEF0123456789ABCDEF01, 1700000000]
+    lines = ["#[test]", "fn range_accept_maximum_values() {"]
+    lines.append(main_call(salt, [M248, M248, M248, M248, M248, M160, M248]))
+    lines += ["}", ""]
+    for i, nm in enumerate(FIELD_NAMES):
+        f = list(base)
+        f[i] = 2**160 if i == 5 else 2**248
+        lines += ["#[test(should_fail)]", f"fn range_reject_{nm}_too_large() {{", main_call(salt, f), "}", ""]
+    f = list(base)
+    f[5] = 2**248
+    lines += ["#[test(should_fail)]", "fn range_reject_executor_248_bit() {", main_call(salt, f), "}", ""]
+    return lines
 
 
 def write_witnesses(d: Path, n: int):
