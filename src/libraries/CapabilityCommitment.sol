@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: CC0-1.0
 pragma solidity ^0.8.0;
 
-/// @title CapabilityCommitment — Canonical Domain-Separated Hashing
+/// @title CapabilityCommitment, Canonical Domain-Separated Hashing
 /// @notice Computes nullifier and capability commitment exactly as specified
-///         in ERC-1953 §3.3. These functions MUST be used by both the circuit
+///         in ERC-8380 §3.3. These functions MUST be used by both the circuit
 ///         and any Solidity-side parity checks.
 library CapabilityCommitment {
-    bytes32 internal constant NULLIFIER_TAG = keccak256("ERC-1953/nullifier/v1");
-    bytes32 internal constant CAPABILITY_TAG = keccak256("ERC-1953/capability/v1");
+    bytes32 internal constant NULLIFIER_TAG = keccak256("ERC-8380/nullifier/v1");
+    bytes32 internal constant CAPABILITY_TAG = keccak256("ERC-8380/capability/v1");
 
     /// @notice Compute nullifier = H(NULLIFIER_TAG, salt)
     function computeNullifier(bytes32 salt) internal pure returns (bytes32) {
@@ -16,6 +16,9 @@ library CapabilityCommitment {
 
     /// @notice Compute capabilityCommitment = H(CAPABILITY_TAG, salt, agentId, homeChainId,
     ///         homeDomainId, capabilityIndex, actionCommitment, executor, expiry)
+    /// @dev executor and expiry MUST be in the preimage. Neither is otherwise constrained by
+    ///      the circuit, so a salt holder could pair a valid proof with an arbitrary executor
+    ///      or an unbounded expiry if either were left out.
     function computeCapabilityCommitment(
         bytes32 salt,
         uint256 agentId,
