@@ -1,0 +1,1956 @@
+{
+  "bb": "6.0.0",
+  "description": "bb verify ground truth for mutated ERC-8380 proof fixtures",
+  "entries": {
+    "m0000": {
+      "bb_status": 0,
+      "expected": true,
+      "kind": "control",
+      "label": "unmodified",
+      "proof": "test/fixtures/mutants/m0000/proof",
+      "public_inputs": "test/fixtures/mutants/m0000/public_inputs",
+      "scenario": "valid"
+    },
+    "m0001": {
+      "bb_status": 0,
+      "expected": true,
+      "kind": "control",
+      "label": "unmodified",
+      "proof": "test/fixtures/mutants/m0001/proof",
+      "public_inputs": "test/fixtures/mutants/m0001/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0002": {
+      "bb_status": 0,
+      "expected": true,
+      "kind": "control",
+      "label": "unmodified",
+      "proof": "test/fixtures/mutants/m0002/proof",
+      "public_inputs": "test/fixtures/mutants/m0002/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0003": {
+      "bb_status": 0,
+      "expected": true,
+      "kind": "control",
+      "label": "unmodified",
+      "proof": "test/fixtures/mutants/m0003/proof",
+      "public_inputs": "test/fixtures/mutants/m0003/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0004": {
+      "bb_status": 0,
+      "expected": true,
+      "kind": "control",
+      "label": "unmodified",
+      "proof": "test/fixtures/mutants/m0004/proof",
+      "public_inputs": "test/fixtures/mutants/m0004/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0005": {
+      "bb_status": 0,
+      "expected": true,
+      "kind": "control",
+      "label": "unmodified",
+      "proof": "test/fixtures/mutants/m0005/proof",
+      "public_inputs": "test/fixtures/mutants/m0005/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0006": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_0",
+      "proof": "test/fixtures/mutants/m0006/proof",
+      "public_inputs": "test/fixtures/mutants/m0006/public_inputs",
+      "scenario": "valid"
+    },
+    "m0007": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_812",
+      "proof": "test/fixtures/mutants/m0007/proof",
+      "public_inputs": "test/fixtures/mutants/m0007/public_inputs",
+      "scenario": "valid"
+    },
+    "m0008": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_1625",
+      "proof": "test/fixtures/mutants/m0008/proof",
+      "public_inputs": "test/fixtures/mutants/m0008/public_inputs",
+      "scenario": "valid"
+    },
+    "m0009": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_2438",
+      "proof": "test/fixtures/mutants/m0009/proof",
+      "public_inputs": "test/fixtures/mutants/m0009/public_inputs",
+      "scenario": "valid"
+    },
+    "m0010": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_3251",
+      "proof": "test/fixtures/mutants/m0010/proof",
+      "public_inputs": "test/fixtures/mutants/m0010/public_inputs",
+      "scenario": "valid"
+    },
+    "m0011": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4064",
+      "proof": "test/fixtures/mutants/m0011/proof",
+      "public_inputs": "test/fixtures/mutants/m0011/public_inputs",
+      "scenario": "valid"
+    },
+    "m0012": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4876",
+      "proof": "test/fixtures/mutants/m0012/proof",
+      "public_inputs": "test/fixtures/mutants/m0012/public_inputs",
+      "scenario": "valid"
+    },
+    "m0013": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_5689",
+      "proof": "test/fixtures/mutants/m0013/proof",
+      "public_inputs": "test/fixtures/mutants/m0013/public_inputs",
+      "scenario": "valid"
+    },
+    "m0014": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_6502",
+      "proof": "test/fixtures/mutants/m0014/proof",
+      "public_inputs": "test/fixtures/mutants/m0014/public_inputs",
+      "scenario": "valid"
+    },
+    "m0015": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_7315",
+      "proof": "test/fixtures/mutants/m0015/proof",
+      "public_inputs": "test/fixtures/mutants/m0015/public_inputs",
+      "scenario": "valid"
+    },
+    "m0016": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_0",
+      "proof": "test/fixtures/mutants/m0016/proof",
+      "public_inputs": "test/fixtures/mutants/m0016/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0017": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_812",
+      "proof": "test/fixtures/mutants/m0017/proof",
+      "public_inputs": "test/fixtures/mutants/m0017/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0018": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_1625",
+      "proof": "test/fixtures/mutants/m0018/proof",
+      "public_inputs": "test/fixtures/mutants/m0018/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0019": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_2438",
+      "proof": "test/fixtures/mutants/m0019/proof",
+      "public_inputs": "test/fixtures/mutants/m0019/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0020": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_3251",
+      "proof": "test/fixtures/mutants/m0020/proof",
+      "public_inputs": "test/fixtures/mutants/m0020/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0021": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4064",
+      "proof": "test/fixtures/mutants/m0021/proof",
+      "public_inputs": "test/fixtures/mutants/m0021/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0022": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4876",
+      "proof": "test/fixtures/mutants/m0022/proof",
+      "public_inputs": "test/fixtures/mutants/m0022/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0023": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_5689",
+      "proof": "test/fixtures/mutants/m0023/proof",
+      "public_inputs": "test/fixtures/mutants/m0023/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0024": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_6502",
+      "proof": "test/fixtures/mutants/m0024/proof",
+      "public_inputs": "test/fixtures/mutants/m0024/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0025": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_7315",
+      "proof": "test/fixtures/mutants/m0025/proof",
+      "public_inputs": "test/fixtures/mutants/m0025/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0026": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_0",
+      "proof": "test/fixtures/mutants/m0026/proof",
+      "public_inputs": "test/fixtures/mutants/m0026/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0027": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_812",
+      "proof": "test/fixtures/mutants/m0027/proof",
+      "public_inputs": "test/fixtures/mutants/m0027/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0028": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_1625",
+      "proof": "test/fixtures/mutants/m0028/proof",
+      "public_inputs": "test/fixtures/mutants/m0028/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0029": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_2438",
+      "proof": "test/fixtures/mutants/m0029/proof",
+      "public_inputs": "test/fixtures/mutants/m0029/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0030": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_3251",
+      "proof": "test/fixtures/mutants/m0030/proof",
+      "public_inputs": "test/fixtures/mutants/m0030/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0031": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4064",
+      "proof": "test/fixtures/mutants/m0031/proof",
+      "public_inputs": "test/fixtures/mutants/m0031/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0032": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4876",
+      "proof": "test/fixtures/mutants/m0032/proof",
+      "public_inputs": "test/fixtures/mutants/m0032/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0033": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_5689",
+      "proof": "test/fixtures/mutants/m0033/proof",
+      "public_inputs": "test/fixtures/mutants/m0033/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0034": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_6502",
+      "proof": "test/fixtures/mutants/m0034/proof",
+      "public_inputs": "test/fixtures/mutants/m0034/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0035": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_7315",
+      "proof": "test/fixtures/mutants/m0035/proof",
+      "public_inputs": "test/fixtures/mutants/m0035/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0036": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_0",
+      "proof": "test/fixtures/mutants/m0036/proof",
+      "public_inputs": "test/fixtures/mutants/m0036/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0037": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_812",
+      "proof": "test/fixtures/mutants/m0037/proof",
+      "public_inputs": "test/fixtures/mutants/m0037/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0038": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_1625",
+      "proof": "test/fixtures/mutants/m0038/proof",
+      "public_inputs": "test/fixtures/mutants/m0038/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0039": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_2438",
+      "proof": "test/fixtures/mutants/m0039/proof",
+      "public_inputs": "test/fixtures/mutants/m0039/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0040": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_3251",
+      "proof": "test/fixtures/mutants/m0040/proof",
+      "public_inputs": "test/fixtures/mutants/m0040/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0041": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4064",
+      "proof": "test/fixtures/mutants/m0041/proof",
+      "public_inputs": "test/fixtures/mutants/m0041/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0042": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4876",
+      "proof": "test/fixtures/mutants/m0042/proof",
+      "public_inputs": "test/fixtures/mutants/m0042/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0043": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_5689",
+      "proof": "test/fixtures/mutants/m0043/proof",
+      "public_inputs": "test/fixtures/mutants/m0043/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0044": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_6502",
+      "proof": "test/fixtures/mutants/m0044/proof",
+      "public_inputs": "test/fixtures/mutants/m0044/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0045": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_7315",
+      "proof": "test/fixtures/mutants/m0045/proof",
+      "public_inputs": "test/fixtures/mutants/m0045/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0046": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_0",
+      "proof": "test/fixtures/mutants/m0046/proof",
+      "public_inputs": "test/fixtures/mutants/m0046/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0047": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_812",
+      "proof": "test/fixtures/mutants/m0047/proof",
+      "public_inputs": "test/fixtures/mutants/m0047/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0048": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_1625",
+      "proof": "test/fixtures/mutants/m0048/proof",
+      "public_inputs": "test/fixtures/mutants/m0048/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0049": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_2438",
+      "proof": "test/fixtures/mutants/m0049/proof",
+      "public_inputs": "test/fixtures/mutants/m0049/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0050": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_3251",
+      "proof": "test/fixtures/mutants/m0050/proof",
+      "public_inputs": "test/fixtures/mutants/m0050/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0051": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4064",
+      "proof": "test/fixtures/mutants/m0051/proof",
+      "public_inputs": "test/fixtures/mutants/m0051/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0052": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4876",
+      "proof": "test/fixtures/mutants/m0052/proof",
+      "public_inputs": "test/fixtures/mutants/m0052/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0053": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_5689",
+      "proof": "test/fixtures/mutants/m0053/proof",
+      "public_inputs": "test/fixtures/mutants/m0053/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0054": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_6502",
+      "proof": "test/fixtures/mutants/m0054/proof",
+      "public_inputs": "test/fixtures/mutants/m0054/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0055": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_7315",
+      "proof": "test/fixtures/mutants/m0055/proof",
+      "public_inputs": "test/fixtures/mutants/m0055/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0056": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_0",
+      "proof": "test/fixtures/mutants/m0056/proof",
+      "public_inputs": "test/fixtures/mutants/m0056/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0057": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_812",
+      "proof": "test/fixtures/mutants/m0057/proof",
+      "public_inputs": "test/fixtures/mutants/m0057/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0058": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_1625",
+      "proof": "test/fixtures/mutants/m0058/proof",
+      "public_inputs": "test/fixtures/mutants/m0058/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0059": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_2438",
+      "proof": "test/fixtures/mutants/m0059/proof",
+      "public_inputs": "test/fixtures/mutants/m0059/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0060": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_3251",
+      "proof": "test/fixtures/mutants/m0060/proof",
+      "public_inputs": "test/fixtures/mutants/m0060/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0061": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4064",
+      "proof": "test/fixtures/mutants/m0061/proof",
+      "public_inputs": "test/fixtures/mutants/m0061/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0062": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_4876",
+      "proof": "test/fixtures/mutants/m0062/proof",
+      "public_inputs": "test/fixtures/mutants/m0062/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0063": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_5689",
+      "proof": "test/fixtures/mutants/m0063/proof",
+      "public_inputs": "test/fixtures/mutants/m0063/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0064": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_6502",
+      "proof": "test/fixtures/mutants/m0064/proof",
+      "public_inputs": "test/fixtures/mutants/m0064/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0065": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_one",
+      "label": "offset_7315",
+      "proof": "test/fixtures/mutants/m0065/proof",
+      "public_inputs": "test/fixtures/mutants/m0065/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0066": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_2",
+      "proof": "test/fixtures/mutants/m0066/proof",
+      "public_inputs": "test/fixtures/mutants/m0066/public_inputs",
+      "scenario": "valid"
+    },
+    "m0067": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_3",
+      "proof": "test/fixtures/mutants/m0067/proof",
+      "public_inputs": "test/fixtures/mutants/m0067/public_inputs",
+      "scenario": "valid"
+    },
+    "m0068": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_4",
+      "proof": "test/fixtures/mutants/m0068/proof",
+      "public_inputs": "test/fixtures/mutants/m0068/public_inputs",
+      "scenario": "valid"
+    },
+    "m0069": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_5",
+      "proof": "test/fixtures/mutants/m0069/proof",
+      "public_inputs": "test/fixtures/mutants/m0069/public_inputs",
+      "scenario": "valid"
+    },
+    "m0070": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_6",
+      "proof": "test/fixtures/mutants/m0070/proof",
+      "public_inputs": "test/fixtures/mutants/m0070/public_inputs",
+      "scenario": "valid"
+    },
+    "m0071": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_2",
+      "proof": "test/fixtures/mutants/m0071/proof",
+      "public_inputs": "test/fixtures/mutants/m0071/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0072": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_3",
+      "proof": "test/fixtures/mutants/m0072/proof",
+      "public_inputs": "test/fixtures/mutants/m0072/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0073": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_4",
+      "proof": "test/fixtures/mutants/m0073/proof",
+      "public_inputs": "test/fixtures/mutants/m0073/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0074": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_5",
+      "proof": "test/fixtures/mutants/m0074/proof",
+      "public_inputs": "test/fixtures/mutants/m0074/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0075": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_6",
+      "proof": "test/fixtures/mutants/m0075/proof",
+      "public_inputs": "test/fixtures/mutants/m0075/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0076": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_2",
+      "proof": "test/fixtures/mutants/m0076/proof",
+      "public_inputs": "test/fixtures/mutants/m0076/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0077": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_3",
+      "proof": "test/fixtures/mutants/m0077/proof",
+      "public_inputs": "test/fixtures/mutants/m0077/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0078": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_4",
+      "proof": "test/fixtures/mutants/m0078/proof",
+      "public_inputs": "test/fixtures/mutants/m0078/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0079": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_5",
+      "proof": "test/fixtures/mutants/m0079/proof",
+      "public_inputs": "test/fixtures/mutants/m0079/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0080": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_6",
+      "proof": "test/fixtures/mutants/m0080/proof",
+      "public_inputs": "test/fixtures/mutants/m0080/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0081": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_2",
+      "proof": "test/fixtures/mutants/m0081/proof",
+      "public_inputs": "test/fixtures/mutants/m0081/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0082": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_3",
+      "proof": "test/fixtures/mutants/m0082/proof",
+      "public_inputs": "test/fixtures/mutants/m0082/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0083": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_4",
+      "proof": "test/fixtures/mutants/m0083/proof",
+      "public_inputs": "test/fixtures/mutants/m0083/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0084": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_5",
+      "proof": "test/fixtures/mutants/m0084/proof",
+      "public_inputs": "test/fixtures/mutants/m0084/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0085": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_6",
+      "proof": "test/fixtures/mutants/m0085/proof",
+      "public_inputs": "test/fixtures/mutants/m0085/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0086": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_2",
+      "proof": "test/fixtures/mutants/m0086/proof",
+      "public_inputs": "test/fixtures/mutants/m0086/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0087": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_3",
+      "proof": "test/fixtures/mutants/m0087/proof",
+      "public_inputs": "test/fixtures/mutants/m0087/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0088": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_4",
+      "proof": "test/fixtures/mutants/m0088/proof",
+      "public_inputs": "test/fixtures/mutants/m0088/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0089": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_5",
+      "proof": "test/fixtures/mutants/m0089/proof",
+      "public_inputs": "test/fixtures/mutants/m0089/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0090": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_6",
+      "proof": "test/fixtures/mutants/m0090/proof",
+      "public_inputs": "test/fixtures/mutants/m0090/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0091": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_2",
+      "proof": "test/fixtures/mutants/m0091/proof",
+      "public_inputs": "test/fixtures/mutants/m0091/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0092": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_3",
+      "proof": "test/fixtures/mutants/m0092/proof",
+      "public_inputs": "test/fixtures/mutants/m0092/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0093": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_4",
+      "proof": "test/fixtures/mutants/m0093/proof",
+      "public_inputs": "test/fixtures/mutants/m0093/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0094": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_5",
+      "proof": "test/fixtures/mutants/m0094/proof",
+      "public_inputs": "test/fixtures/mutants/m0094/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0095": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "flip_many",
+      "label": "count_6",
+      "proof": "test/fixtures/mutants/m0095/proof",
+      "public_inputs": "test/fixtures/mutants/m0095/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0096": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0096/proof",
+      "public_inputs": "test/fixtures/mutants/m0096/public_inputs",
+      "scenario": "valid"
+    },
+    "m0097": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0097/proof",
+      "public_inputs": "test/fixtures/mutants/m0097/public_inputs",
+      "scenario": "valid"
+    },
+    "m0098": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0098/proof",
+      "public_inputs": "test/fixtures/mutants/m0098/public_inputs",
+      "scenario": "valid"
+    },
+    "m0099": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0099/proof",
+      "public_inputs": "test/fixtures/mutants/m0099/public_inputs",
+      "scenario": "valid"
+    },
+    "m0100": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0100/proof",
+      "public_inputs": "test/fixtures/mutants/m0100/public_inputs",
+      "scenario": "valid"
+    },
+    "m0101": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0101/proof",
+      "public_inputs": "test/fixtures/mutants/m0101/public_inputs",
+      "scenario": "valid"
+    },
+    "m0102": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0102/proof",
+      "public_inputs": "test/fixtures/mutants/m0102/public_inputs",
+      "scenario": "valid"
+    },
+    "m0103": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0103/proof",
+      "public_inputs": "test/fixtures/mutants/m0103/public_inputs",
+      "scenario": "valid"
+    },
+    "m0104": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0104/proof",
+      "public_inputs": "test/fixtures/mutants/m0104/public_inputs",
+      "scenario": "valid"
+    },
+    "m0105": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0105/proof",
+      "public_inputs": "test/fixtures/mutants/m0105/public_inputs",
+      "scenario": "valid"
+    },
+    "m0106": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0106/proof",
+      "public_inputs": "test/fixtures/mutants/m0106/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0107": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0107/proof",
+      "public_inputs": "test/fixtures/mutants/m0107/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0108": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0108/proof",
+      "public_inputs": "test/fixtures/mutants/m0108/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0109": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0109/proof",
+      "public_inputs": "test/fixtures/mutants/m0109/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0110": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0110/proof",
+      "public_inputs": "test/fixtures/mutants/m0110/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0111": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0111/proof",
+      "public_inputs": "test/fixtures/mutants/m0111/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0112": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0112/proof",
+      "public_inputs": "test/fixtures/mutants/m0112/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0113": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0113/proof",
+      "public_inputs": "test/fixtures/mutants/m0113/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0114": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0114/proof",
+      "public_inputs": "test/fixtures/mutants/m0114/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0115": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0115/proof",
+      "public_inputs": "test/fixtures/mutants/m0115/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0116": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0116/proof",
+      "public_inputs": "test/fixtures/mutants/m0116/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0117": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0117/proof",
+      "public_inputs": "test/fixtures/mutants/m0117/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0118": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0118/proof",
+      "public_inputs": "test/fixtures/mutants/m0118/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0119": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0119/proof",
+      "public_inputs": "test/fixtures/mutants/m0119/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0120": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0120/proof",
+      "public_inputs": "test/fixtures/mutants/m0120/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0121": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0121/proof",
+      "public_inputs": "test/fixtures/mutants/m0121/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0122": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0122/proof",
+      "public_inputs": "test/fixtures/mutants/m0122/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0123": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0123/proof",
+      "public_inputs": "test/fixtures/mutants/m0123/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0124": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0124/proof",
+      "public_inputs": "test/fixtures/mutants/m0124/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0125": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0125/proof",
+      "public_inputs": "test/fixtures/mutants/m0125/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0126": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0126/proof",
+      "public_inputs": "test/fixtures/mutants/m0126/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0127": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0127/proof",
+      "public_inputs": "test/fixtures/mutants/m0127/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0128": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0128/proof",
+      "public_inputs": "test/fixtures/mutants/m0128/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0129": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0129/proof",
+      "public_inputs": "test/fixtures/mutants/m0129/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0130": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0130/proof",
+      "public_inputs": "test/fixtures/mutants/m0130/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0131": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0131/proof",
+      "public_inputs": "test/fixtures/mutants/m0131/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0132": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0132/proof",
+      "public_inputs": "test/fixtures/mutants/m0132/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0133": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0133/proof",
+      "public_inputs": "test/fixtures/mutants/m0133/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0134": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0134/proof",
+      "public_inputs": "test/fixtures/mutants/m0134/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0135": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0135/proof",
+      "public_inputs": "test/fixtures/mutants/m0135/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0136": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0136/proof",
+      "public_inputs": "test/fixtures/mutants/m0136/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0137": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0137/proof",
+      "public_inputs": "test/fixtures/mutants/m0137/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0138": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0138/proof",
+      "public_inputs": "test/fixtures/mutants/m0138/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0139": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0139/proof",
+      "public_inputs": "test/fixtures/mutants/m0139/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0140": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0140/proof",
+      "public_inputs": "test/fixtures/mutants/m0140/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0141": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0141/proof",
+      "public_inputs": "test/fixtures/mutants/m0141/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0142": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0142/proof",
+      "public_inputs": "test/fixtures/mutants/m0142/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0143": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0143/proof",
+      "public_inputs": "test/fixtures/mutants/m0143/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0144": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0144/proof",
+      "public_inputs": "test/fixtures/mutants/m0144/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0145": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0145/proof",
+      "public_inputs": "test/fixtures/mutants/m0145/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0146": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0146/proof",
+      "public_inputs": "test/fixtures/mutants/m0146/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0147": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1_at_4063",
+      "proof": "test/fixtures/mutants/m0147/proof",
+      "public_inputs": "test/fixtures/mutants/m0147/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0148": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0148/proof",
+      "public_inputs": "test/fixtures/mutants/m0148/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0149": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_8_at_4060",
+      "proof": "test/fixtures/mutants/m0149/proof",
+      "public_inputs": "test/fixtures/mutants/m0149/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0150": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0150/proof",
+      "public_inputs": "test/fixtures/mutants/m0150/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0151": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_32_at_4048",
+      "proof": "test/fixtures/mutants/m0151/proof",
+      "public_inputs": "test/fixtures/mutants/m0151/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0152": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0152/proof",
+      "public_inputs": "test/fixtures/mutants/m0152/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0153": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_256_at_3936",
+      "proof": "test/fixtures/mutants/m0153/proof",
+      "public_inputs": "test/fixtures/mutants/m0153/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0154": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "zero_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0154/proof",
+      "public_inputs": "test/fixtures/mutants/m0154/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0155": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "ff_range",
+      "label": "len_1024_at_3552",
+      "proof": "test/fixtures/mutants/m0155/proof",
+      "public_inputs": "test/fixtures/mutants/m0155/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0156": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_8127",
+      "proof": "test/fixtures/mutants/m0156/proof",
+      "public_inputs": "test/fixtures/mutants/m0156/public_inputs",
+      "scenario": "valid"
+    },
+    "m0157": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_4096",
+      "proof": "test/fixtures/mutants/m0157/proof",
+      "public_inputs": "test/fixtures/mutants/m0157/public_inputs",
+      "scenario": "valid"
+    },
+    "m0158": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_512",
+      "proof": "test/fixtures/mutants/m0158/proof",
+      "public_inputs": "test/fixtures/mutants/m0158/public_inputs",
+      "scenario": "valid"
+    },
+    "m0159": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_64",
+      "proof": "test/fixtures/mutants/m0159/proof",
+      "public_inputs": "test/fixtures/mutants/m0159/public_inputs",
+      "scenario": "valid"
+    },
+    "m0160": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_1",
+      "proof": "test/fixtures/mutants/m0160/proof",
+      "public_inputs": "test/fixtures/mutants/m0160/public_inputs",
+      "scenario": "valid"
+    },
+    "m0161": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_8",
+      "proof": "test/fixtures/mutants/m0161/proof",
+      "public_inputs": "test/fixtures/mutants/m0161/public_inputs",
+      "scenario": "valid"
+    },
+    "m0162": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_32",
+      "proof": "test/fixtures/mutants/m0162/proof",
+      "public_inputs": "test/fixtures/mutants/m0162/public_inputs",
+      "scenario": "valid"
+    },
+    "m0163": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_256",
+      "proof": "test/fixtures/mutants/m0163/proof",
+      "public_inputs": "test/fixtures/mutants/m0163/public_inputs",
+      "scenario": "valid"
+    },
+    "m0164": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_8127",
+      "proof": "test/fixtures/mutants/m0164/proof",
+      "public_inputs": "test/fixtures/mutants/m0164/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0165": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_4096",
+      "proof": "test/fixtures/mutants/m0165/proof",
+      "public_inputs": "test/fixtures/mutants/m0165/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0166": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_512",
+      "proof": "test/fixtures/mutants/m0166/proof",
+      "public_inputs": "test/fixtures/mutants/m0166/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0167": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_64",
+      "proof": "test/fixtures/mutants/m0167/proof",
+      "public_inputs": "test/fixtures/mutants/m0167/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0168": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_1",
+      "proof": "test/fixtures/mutants/m0168/proof",
+      "public_inputs": "test/fixtures/mutants/m0168/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0169": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_8",
+      "proof": "test/fixtures/mutants/m0169/proof",
+      "public_inputs": "test/fixtures/mutants/m0169/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0170": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_32",
+      "proof": "test/fixtures/mutants/m0170/proof",
+      "public_inputs": "test/fixtures/mutants/m0170/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0171": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_256",
+      "proof": "test/fixtures/mutants/m0171/proof",
+      "public_inputs": "test/fixtures/mutants/m0171/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0172": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_8127",
+      "proof": "test/fixtures/mutants/m0172/proof",
+      "public_inputs": "test/fixtures/mutants/m0172/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0173": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_4096",
+      "proof": "test/fixtures/mutants/m0173/proof",
+      "public_inputs": "test/fixtures/mutants/m0173/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0174": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_512",
+      "proof": "test/fixtures/mutants/m0174/proof",
+      "public_inputs": "test/fixtures/mutants/m0174/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0175": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_64",
+      "proof": "test/fixtures/mutants/m0175/proof",
+      "public_inputs": "test/fixtures/mutants/m0175/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0176": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_1",
+      "proof": "test/fixtures/mutants/m0176/proof",
+      "public_inputs": "test/fixtures/mutants/m0176/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0177": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_8",
+      "proof": "test/fixtures/mutants/m0177/proof",
+      "public_inputs": "test/fixtures/mutants/m0177/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0178": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_32",
+      "proof": "test/fixtures/mutants/m0178/proof",
+      "public_inputs": "test/fixtures/mutants/m0178/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0179": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_256",
+      "proof": "test/fixtures/mutants/m0179/proof",
+      "public_inputs": "test/fixtures/mutants/m0179/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0180": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_8127",
+      "proof": "test/fixtures/mutants/m0180/proof",
+      "public_inputs": "test/fixtures/mutants/m0180/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0181": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_4096",
+      "proof": "test/fixtures/mutants/m0181/proof",
+      "public_inputs": "test/fixtures/mutants/m0181/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0182": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_512",
+      "proof": "test/fixtures/mutants/m0182/proof",
+      "public_inputs": "test/fixtures/mutants/m0182/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0183": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_64",
+      "proof": "test/fixtures/mutants/m0183/proof",
+      "public_inputs": "test/fixtures/mutants/m0183/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0184": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_1",
+      "proof": "test/fixtures/mutants/m0184/proof",
+      "public_inputs": "test/fixtures/mutants/m0184/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0185": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_8",
+      "proof": "test/fixtures/mutants/m0185/proof",
+      "public_inputs": "test/fixtures/mutants/m0185/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0186": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_32",
+      "proof": "test/fixtures/mutants/m0186/proof",
+      "public_inputs": "test/fixtures/mutants/m0186/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0187": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_256",
+      "proof": "test/fixtures/mutants/m0187/proof",
+      "public_inputs": "test/fixtures/mutants/m0187/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0188": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_8127",
+      "proof": "test/fixtures/mutants/m0188/proof",
+      "public_inputs": "test/fixtures/mutants/m0188/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0189": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_4096",
+      "proof": "test/fixtures/mutants/m0189/proof",
+      "public_inputs": "test/fixtures/mutants/m0189/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0190": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_512",
+      "proof": "test/fixtures/mutants/m0190/proof",
+      "public_inputs": "test/fixtures/mutants/m0190/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0191": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_64",
+      "proof": "test/fixtures/mutants/m0191/proof",
+      "public_inputs": "test/fixtures/mutants/m0191/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0192": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_1",
+      "proof": "test/fixtures/mutants/m0192/proof",
+      "public_inputs": "test/fixtures/mutants/m0192/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0193": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_8",
+      "proof": "test/fixtures/mutants/m0193/proof",
+      "public_inputs": "test/fixtures/mutants/m0193/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0194": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_32",
+      "proof": "test/fixtures/mutants/m0194/proof",
+      "public_inputs": "test/fixtures/mutants/m0194/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0195": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_256",
+      "proof": "test/fixtures/mutants/m0195/proof",
+      "public_inputs": "test/fixtures/mutants/m0195/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0196": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_8127",
+      "proof": "test/fixtures/mutants/m0196/proof",
+      "public_inputs": "test/fixtures/mutants/m0196/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0197": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_4096",
+      "proof": "test/fixtures/mutants/m0197/proof",
+      "public_inputs": "test/fixtures/mutants/m0197/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0198": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_512",
+      "proof": "test/fixtures/mutants/m0198/proof",
+      "public_inputs": "test/fixtures/mutants/m0198/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0199": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "truncate",
+      "label": "len_64",
+      "proof": "test/fixtures/mutants/m0199/proof",
+      "public_inputs": "test/fixtures/mutants/m0199/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0200": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_1",
+      "proof": "test/fixtures/mutants/m0200/proof",
+      "public_inputs": "test/fixtures/mutants/m0200/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0201": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_8",
+      "proof": "test/fixtures/mutants/m0201/proof",
+      "public_inputs": "test/fixtures/mutants/m0201/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0202": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_32",
+      "proof": "test/fixtures/mutants/m0202/proof",
+      "public_inputs": "test/fixtures/mutants/m0202/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0203": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "append",
+      "label": "extra_256",
+      "proof": "test/fixtures/mutants/m0203/proof",
+      "public_inputs": "test/fixtures/mutants/m0203/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0204": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "cross_scenario",
+      "label": "proof_from_coupled_idx0",
+      "proof": "test/fixtures/mutants/m0204/proof",
+      "public_inputs": "test/fixtures/mutants/m0204/public_inputs",
+      "scenario": "valid"
+    },
+    "m0205": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "cross_scenario",
+      "label": "proof_from_coupled_idx1",
+      "proof": "test/fixtures/mutants/m0205/proof",
+      "public_inputs": "test/fixtures/mutants/m0205/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0206": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "cross_scenario",
+      "label": "proof_from_unit_idx1",
+      "proof": "test/fixtures/mutants/m0206/proof",
+      "public_inputs": "test/fixtures/mutants/m0206/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0207": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "cross_scenario",
+      "label": "proof_from_action42_idx0",
+      "proof": "test/fixtures/mutants/m0207/proof",
+      "public_inputs": "test/fixtures/mutants/m0207/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0208": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "cross_scenario",
+      "label": "proof_from_grief_idx0",
+      "proof": "test/fixtures/mutants/m0208/proof",
+      "public_inputs": "test/fixtures/mutants/m0208/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0209": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "cross_scenario",
+      "label": "proof_from_valid",
+      "proof": "test/fixtures/mutants/m0209/proof",
+      "public_inputs": "test/fixtures/mutants/m0209/public_inputs",
+      "scenario": "grief_idx0"
+    },
+    "m0210": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "public_input_flip",
+      "label": "first_word_bit_0",
+      "proof": "test/fixtures/mutants/m0210/proof",
+      "public_inputs": "test/fixtures/mutants/m0210/public_inputs",
+      "scenario": "valid"
+    },
+    "m0211": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "public_input_flip",
+      "label": "first_word_bit_0",
+      "proof": "test/fixtures/mutants/m0211/proof",
+      "public_inputs": "test/fixtures/mutants/m0211/public_inputs",
+      "scenario": "coupled_idx0"
+    },
+    "m0212": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "public_input_flip",
+      "label": "first_word_bit_0",
+      "proof": "test/fixtures/mutants/m0212/proof",
+      "public_inputs": "test/fixtures/mutants/m0212/public_inputs",
+      "scenario": "coupled_idx1"
+    },
+    "m0213": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "public_input_flip",
+      "label": "first_word_bit_0",
+      "proof": "test/fixtures/mutants/m0213/proof",
+      "public_inputs": "test/fixtures/mutants/m0213/public_inputs",
+      "scenario": "unit_idx1"
+    },
+    "m0214": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "public_input_flip",
+      "label": "first_word_bit_0",
+      "proof": "test/fixtures/mutants/m0214/proof",
+      "public_inputs": "test/fixtures/mutants/m0214/public_inputs",
+      "scenario": "action42_idx0"
+    },
+    "m0215": {
+      "bb_status": 1,
+      "expected": false,
+      "kind": "public_input_flip",
+      "label": "first_word_bit_0",
+      "proof": "test/fixtures/mutants/m0215/proof",
+      "public_inputs": "test/fixtures/mutants/m0215/public_inputs",
+      "scenario": "grief_idx0"
+    }
+  },
+  "mutated": 210,
+  "nargo": "nargo version = 1.0.0",
+  "seed": 1953,
+  "target": "evm-no-zk",
+  "total": 216,
+  "vk_hash": "0x0694b0880714ad3d8838e1d2949d528728329bcf48ab657a644ad896c9f09c9a"
+}

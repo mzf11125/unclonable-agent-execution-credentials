@@ -62,6 +62,11 @@ jobs:
       - name: Committed fixtures must match regenerated fixtures
         run: git diff --exit-code -- test/fixtures
 
+      - name: Regenerate the differential mutant corpus and compare with the committed corpus
+        run: |
+          python3 script/gen_proof_mutants.py --vk noir/nullifier/target/bb/vk
+          git diff --exit-code -- test/fixtures/mutants
+
       - name: Forge end-to-end real-proof tests
         run: forge test --match-path "test/e2e/*"
 

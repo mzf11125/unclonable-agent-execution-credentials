@@ -90,6 +90,9 @@ Two GitHub workflows, each proving a different claim. Neither is an audit.
 |-------|-----------|--------------|
 | The Guard logic: check order, issuance, burn coupled to execution, collision classification | [`guard-unit-tests`](./.github/workflows/guard-unit-tests.yml) | `forge test` on everything except `test/e2e/`. Guard tests use real proofs, but they prove Guard logic only, not the circuit. |
 | The circuit relation, and that real proofs are accepted or rejected | [`proving-relation-and-real-proofs`](./.github/workflows/proving-relation-and-real-proofs.yml) | `nargo test` (keccak relation, known vectors, should-fail cases), `script/gen_proofs.sh` (each scenario verified offchain with `bb verify`, committed fixtures must match byte for byte), then the e2e and adversarial Forge suites against those proofs. |
+| The generated verifier agrees with bb on mutated proofs | [`proving-relation-and-real-proofs`](./.github/workflows/proving-relation-and-real-proofs.yml) | `script/gen_proof_mutants.py` records bb verdicts for 210 mutated proofs and 6 controls, then `test/e2e/VerifierDifferential.t.sol` checks all 216 verdicts onchain. CI regenerates the corpus and compares it with the committed fixtures. |
+
+See [SOUNDNESS.md](./SOUNDNESS.md) for the full statement of what is checked and what is not.
 
 Not covered by either job: whether [SPEC.md](./SPEC.md) is the right specification, whether the circuit
 matches the specification beyond the listed vectors, the generated verifier's own soundness, key
