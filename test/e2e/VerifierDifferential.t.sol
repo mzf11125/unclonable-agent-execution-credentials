@@ -68,16 +68,23 @@ contract VerifierDifferentialTest is Test {
                 inputs[j] = word;
             }
 
-            // Some mutants make the generated verifier consume billions of gas before it rejects.
-            // Pausing metering here keeps those verdicts observable without changing the verifier.
-            vm.pauseGasMetering();
-            bool actual = verifier.verify(proof, inputs);
-            vm.resumeGasMetering();
+            // The adapter caps the gas it forwards, so even the mutants that make the generated
+            // verifier run for billions of gas return false at a bounded cost.
+            bool actual = _verifyBounded(proof, inputs, ids[i]);
             assertEq(
                 actual,
                 expected,
                 string.concat("verdict mismatch for ", ids[i], " expected ", vm.toString(expected))
             );
         }
+    }
+
+    function _verifyBounded(bytes memory proof, bytes32[] memory inputs, string memory id)
+        internal
+        returns (bool ok)
+    {
+        uint256 gasBefore = gasleft();
+        ok = verifier.verify(proof, inputs);
+        assertLt(gasBefore - gasleft(), 7_000_000, string.concat("unbounded gas for ", id));
     }
 }

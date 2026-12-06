@@ -66,17 +66,20 @@ behind the adapter returns the same verdict as bb. All 216 verdicts agree. The t
 batches because one transaction cannot hold all the verifier calls. A CI step regenerates the
 corpus and compares it with the committed fixtures.
 
-## Observed limitation, gas on malformed proofs
+## Gas on malformed proofs, mitigated in the adapter
 
 Eight single byte mutants make the generated verifier consume about 129 million to 4.15 billion
 gas before rejecting, while bb rejects the same bytes almost immediately. These are proof bytes
-at offsets around 6502 and 7315 in several scenarios. The Forge test pauses gas metering while
-calling the verifier so that the verdict is observable without changing production code.
+at offsets around 6502 and 7315 in several scenarios.
 
-On a public chain such a call would exhaust the transaction gas budget and the Guard call would
-revert rather than return false. This is a liveness and cost observation, not a soundness break.
-No mitigation is implemented here, and no claim is made that the verifier is economical on
-arbitrary attacker supplied proofs.
+`HonkVerifierAdapter` now forwards at most `VERIFIER_GAS_CAP` (6,000,000) gas to the generated
+verifier. A valid proof needs about 2.1 million, so valid proofs are unaffected. A call that runs
+out of gas inside the verifier is caught and mapped to false, so a malformed proof costs a bounded
+amount and the Guard call returns a rejection instead of exhausting the transaction. The
+differential test asserts that every corpus entry stays under 7 million gas.
+
+This is a liveness and cost fix, not a soundness change. The cap is a deployment tradeoff, so a
+future verifier that needs more than 6 million gas for a valid proof would need a higher value.
 
 ## What is not claimed
 
@@ -88,7 +91,7 @@ arbitrary attacker supplied proofs.
 - No claim is made about the soundness of barretenberg, UltraHonk, the Noir `keccak256` dependency,
   or any other third party component.
 - No claim is made about key management, custody, deployment, upgrades, or operational security.
-- No claim is made about gas optimality, including the malformed proof cases noted above.
+- No claim is made about gas optimality, beyond the cap described above.
 - Both CI workflows first ran on the pull request for this work, where `forge-test` and `prove`
   both passed. A passing workflow is still not a production deployment review.
 - Nothing here validates the ERC text, the specification decisions, or any forum discussion.
