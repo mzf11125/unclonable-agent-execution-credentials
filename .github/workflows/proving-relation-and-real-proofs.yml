@@ -33,13 +33,13 @@ jobs:
 
       - name: Install noirup and nargo ${{ env.NARGO_VERSION }}
         run: |
-          curl -L https://raw.githubusercontent.com/noir-lang/noirup/main/install | bash
+          curl -L https://raw.githubusercontent.com/noir-lang/noirup/c3bc9922bf7eeafdaba08fb6518776c4ba263a8c/install | bash
           echo "$HOME/.nargo/bin" >> "$GITHUB_PATH"
           "$HOME/.nargo/bin/noirup" -v "$NARGO_VERSION"
 
       - name: Install bbup and bb ${{ env.BB_VERSION }}
         run: |
-          curl -L https://raw.githubusercontent.com/AztecProtocol/aztec-packages/next/barretenberg/bbup/install | bash
+          curl -L https://raw.githubusercontent.com/AztecProtocol/aztec-packages/073ea66ad92c53ebbf7be70d28973a68a8628942/barretenberg/bbup/install | bash
           echo "$HOME/.bb" >> "$GITHUB_PATH"
           "$HOME/.bb/bbup" -v "$BB_VERSION"
 
