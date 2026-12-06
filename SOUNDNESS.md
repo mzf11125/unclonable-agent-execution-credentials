@@ -89,8 +89,8 @@ arbitrary attacker supplied proofs.
   or any other third party component.
 - No claim is made about key management, custody, deployment, upgrades, or operational security.
 - No claim is made about gas optimality, including the malformed proof cases noted above.
-- Both CI workflows are configured, but at the time of writing they had not been observed to run
-  on GitHub. Passing locally is not the same as passing in continuous integration.
+- Both CI workflows first ran on the pull request for this work, where `forge-test` and `prove`
+  both passed. A passing workflow is still not a production deployment review.
 - Nothing here validates the ERC text, the specification decisions, or any forum discussion.
 
 ## Reproduce locally
