@@ -1,0 +1,10 @@
+salt = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10]
+capability_commitment = "0x003b5a50a79afebcb0db7a755e2ead97f9d9017986cb5ffc92259a8094c3f440"
+agent_id = "0x1"
+home_chain_id = "0xaa36a7"
+home_domain_id = "0x1"
+capability_index = "0x0"
+action_commitment = "0x0"
+executor = "0x000000000000000000000000000000000000beef"
+expiry = "0x6b49d200"
+nullifier = "0x00f1440408c2312bac7edabe51f8e7ab836b64930c3e0de4ef4a47a984e5ce33"
