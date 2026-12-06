@@ -53,6 +53,9 @@ jobs:
         working-directory: noir/nullifier
         run: nargo test
 
+      - name: Committed verifier must match the one rebuilt from the circuit
+        run: bash script/check_verifier.sh
+
       - name: Regenerate proof fixtures and verify each offchain
         run: bash script/gen_proofs.sh
 
