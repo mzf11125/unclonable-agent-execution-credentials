@@ -21,7 +21,7 @@ jobs:
       - name: Install Foundry toolchain
         uses: foundry-rs/foundry-toolchain@v1.9.2
         with:
-          version: stable
+          version: v1.5.1
 
       - name: Build
         run: forge build

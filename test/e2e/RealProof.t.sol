@@ -32,6 +32,23 @@ contract RealProofTest is Fixtures {
         assertTrue(verifier.verify(proof, inputs));
     }
 
+    /// @dev Gas of one valid verify through the adapter. This is the figure the adapter's gas cap has
+    ///      to stay above. The proof and inputs are copied from storage to memory first, because
+    ///      reading the 8 KB proof from storage costs about half a million gas more and a real
+    ///      caller passes calldata, not storage.
+    function test_RealProof_VerifyGasWithinCap() public {
+        bytes memory p = proof;
+        bytes32[] memory pi = inputs;
+        uint256 before = gasleft();
+        bool ok = verifier.verify(p, pi);
+        uint256 used = before - gasleft();
+        emit log_named_uint("valid verify gas through the adapter", used);
+        assertTrue(ok);
+        assertGt(used, 1_000_000, "verify cost fell, update the documented figure");
+        assertLt(used, 2_000_000, "verify cost rose, update the documented figure");
+        assertLt(used, verifier.VERIFIER_GAS_CAP(), "a valid proof must fit under the cap");
+    }
+
     /// @dev Public inputs in spec order:
     ///      0 capabilityCommitment, 1 agentId, 2 homeChainId, 3 homeDomainId,
     ///      4 capabilityIndex, 5 actionCommitment, 6 executor, 7 expiry, 8 nullifier.
