@@ -8,7 +8,7 @@ import {IUnclonableCredential} from "../interfaces/IUnclonableCredential.sol";
 /// @notice Wraps the bb-generated HonkVerifier and builds the public input
 ///         array from an IUnclonableCredential.Capability struct.
 contract HonkVerifierAdapter is IVerifier {
-    /// @notice Gas forwarded to the generated verifier. A valid proof needs about 2.1 million.
+    /// @notice Gas forwarded to the generated verifier. A valid proof needs about 1.54 million.
     /// @dev Some malformed proofs make the generated verifier burn up to billions of gas before it
     ///      rejects. Capping the forwarded gas turns those into a false result with bounded cost.
     uint256 public constant VERIFIER_GAS_CAP = 6_000_000;

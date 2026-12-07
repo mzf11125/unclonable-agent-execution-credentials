@@ -16,11 +16,12 @@ the forum discussion are out of scope.
 
 - nargo 1.0.0
 - bb 6.0.0, verifier target `evm-no-zk`
-- forge 1.5.1-stable, solc 0.8.27
+- forge v1.5.1 (pinned in both workflows), solc 0.8.27
 
 The verification key hash is
 `0x0694b0880714ad3d8838e1d2949d528728329bcf48ab657a644ad896c9f09c9a`.
-Versions and target are pinned in `.github/workflows/proving-relation-and-real-proofs.yml`.
+Versions and target are pinned in `.github/workflows/proving-relation-and-real-proofs.yml`, and forge
+is pinned in both workflows.
 
 ## What was checked
 
@@ -51,18 +52,25 @@ The committed verifier is therefore tied to the committed circuit and toolchain.
 
 ### Differential fuzzing of proofs
 
-`script/gen_proof_mutants.py` constructs 216 entries from the six committed proof fixtures.
-There are 210 mutated proofs and six unmodified proofs used as positive controls. The mutations
+`script/gen_proof_mutants.py` constructs 306 entries from the six committed proof fixtures.
+There are 300 mutated proofs and six unmodified proofs used as positive controls. The mutations
 are deterministic, with seed 1953, and cover single byte flips, byte clusters, zeroed and 0xff
-filled ranges, truncation, appended bytes, proofs from a different scenario, and one public input
-bit flip per scenario.
+filled ranges, truncation, appended bytes, proofs from a different scenario, a low bit flip of
+every public input word in every scenario (so the nullifier and executor are covered), and
+changes to the two final G1 commitments of the proof.
+
+The final commitments matter because they are not hashed into the transcript afterwards, so only
+the final pairing check can reject a change to them. The first version of this corpus never
+reached that check, and replacing `return pairing(...)` with `return true;` in the generated
+verifier left every test green. With the tail entries added (negated y, shifted x, swapped points
+and tails taken from another scenario) the same replacement makes `VerifierDifferential` fail.
 
 For each entry the script runs `bb verify` with the pinned key and target and records the verdict
 in `test/fixtures/mutants/manifest.json`. bb accepted exactly the six unmodified proofs and
-rejected all 210 mutants.
+rejected all 300 mutants.
 
 `test/e2e/VerifierDifferential.t.sol` loads every entry and checks that the generated verifier
-behind the adapter returns the same verdict as bb. All 216 verdicts agree. The test runs in 12
+behind the adapter returns the same verdict as bb. All 306 verdicts agree. The test runs in 12
 batches because one transaction cannot hold all the verifier calls. A CI step regenerates the
 corpus and compares it with the committed fixtures.
 
@@ -73,19 +81,22 @@ gas before rejecting, while bb rejects the same bytes almost immediately. These 
 at offsets around 6502 and 7315 in several scenarios.
 
 `HonkVerifierAdapter` now forwards at most `VERIFIER_GAS_CAP` (6,000,000) gas to the generated
-verifier. A valid proof needs about 2.1 million, so valid proofs are unaffected. A call that runs
+verifier. A valid proof needs about 1.54 million gas through the adapter (measured by
+`test_RealProof_VerifyGasWithinCap`, with the proof already in memory), so valid proofs are
+unaffected. A call that runs
 out of gas inside the verifier is caught and mapped to false, so a malformed proof costs a bounded
 amount and the Guard call returns a rejection instead of exhausting the transaction. The
 differential test asserts that every corpus entry stays under 7 million gas.
 
-The cap also has a liveness edge. If a caller forwards less than about 6 million gas to the
-adapter, the verifier receives less than a valid proof needs. The call then runs out of gas, the
+The cap also has a liveness edge. If a caller supplies so little gas that the verifier receives
+less than the roughly 1.54 million a valid proof needs, the verifier cannot finish. The call then runs out of gas, the
 adapter returns false, and the Guard reverts with `BadProof`, even though the proof is valid. No
 state changes and nothing invalid is accepted, so the caller only has to retry with more gas.
 "Valid proofs are unaffected" therefore holds only when enough gas is supplied.
 
 This is a liveness and cost fix, not a soundness change. The cap is a deployment tradeoff, so a
 future verifier that needs more than 6 million gas for a valid proof would need a higher value.
+The 6 million cap leaves about four times the cost of a valid verify.
 
 ## What is not claimed
 

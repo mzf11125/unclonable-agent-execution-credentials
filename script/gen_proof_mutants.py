@@ -34,6 +34,8 @@ SCENARIOS = [
 ]
 TARGET = "evm-no-zk"
 SEED = 1953
+# Base field modulus of BN254, used to negate the y coordinate of a G1 point.
+BASE_FIELD = 21888242871839275222246405745257275088696311157297823662689037894645226208583
 
 
 def tool_version(cmd, args):
@@ -127,6 +129,39 @@ def build_entries(data):
         mutant = bytearray(pi)
         mutant[0] ^= 0x01
         entries.append((name, "public_input_flip", "first_word_bit_0", proof, bytes(mutant)))
+
+    # The lowest bit of every public input word, one flip per word and scenario. This covers
+    # what the Guard keys on (nullifier, executor, commitment and the rest), and unlike the
+    # high bit above it stays inside the 248 bit range, so only the relation can reject it.
+    names = ["capability_commitment", "agent_id", "home_chain_id", "home_domain_id",
+             "capability_index", "action_commitment", "executor", "expiry", "nullifier"]
+    for name in SCENARIOS:
+        proof, pi = data[name]
+        for w, field in enumerate(names):
+            mutant = bytearray(pi)
+            mutant[32 * w + 31] ^= 0x01
+            entries.append((name, "public_input_word_flip", f"{field}_low_bit", proof, bytes(mutant)))
+
+    # The two final G1 commitments (bytes 8000..8063 and 8064..8127). They are not hashed into the
+    # transcript afterwards, so a change here is rejected only by the final pairing check, never by
+    # sumcheck. Without these entries the pairing check could be deleted and every test would pass.
+    for name in SCENARIOS:
+        proof, pi = data[name]
+        n = len(proof)
+        for start in (n - 128, n - 64):
+            x = int.from_bytes(proof[start:start + 32], "big")
+            y = int.from_bytes(proof[start + 32:start + 64], "big")
+            mutant = bytearray(proof)
+            mutant[start + 32:start + 64] = ((BASE_FIELD - y) % BASE_FIELD).to_bytes(32, "big")
+            entries.append((name, "tail_negate_y", f"point_at_{start}", bytes(mutant), pi))
+            mutant = bytearray(proof)
+            mutant[start:start + 32] = ((x + 1) % BASE_FIELD).to_bytes(32, "big")
+            entries.append((name, "tail_shift_x", f"point_at_{start}", bytes(mutant), pi))
+        mutant = bytearray(proof)
+        mutant[n - 128:n - 64], mutant[n - 64:n] = proof[n - 64:], proof[n - 128:n - 64]
+        entries.append((name, "tail_swap_points", "last_two_g1", bytes(mutant), pi))
+        other_tail = data[SCENARIOS[(SCENARIOS.index(name) + 1) % len(SCENARIOS)]][0][n - 128:]
+        entries.append((name, "tail_from_other", "last_128_bytes", proof[:n - 128] + other_tail, pi))
 
     return entries
 
