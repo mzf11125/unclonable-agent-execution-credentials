@@ -1,0 +1,30 @@
+# Proves the Guard logic only: Solidity tests with the verifier deployed behind the adapter.
+# It does not run the Noir circuit or the proof-generation pipeline, and it does not audit anything.
+name: guard-unit-tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  forge-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository with submodules
+        uses: actions/checkout@v7.0.1
+        with:
+          submodules: recursive
+
+      - name: Install Foundry toolchain
+        uses: foundry-rs/foundry-toolchain@v1.9.2
+        with:
+          version: stable
+
+      - name: Build
+        run: forge build
+
+      - name: Test, excluding the end-to-end suite
+        run: forge test --no-match-path "test/e2e/*"
